@@ -36,31 +36,32 @@ Education
 
 ***2018.03~2020.03:***
 - Master of Science in Computer Science and Engineering  
-  Ulsan National Institute of Science & Technology (UNIST), Ulsan, South Korea
+  Ulsan National Institute of Science & Technology (UNIST), Ulsan,South Korea
 
 ***2010.03~2018.03:***
 - Bachelor of Science in Computer Science and Engineering  
-  Ulsan National Institute of Science & Technology (UNIST) 
-Ulsan, South Korea
+  Ulsan National Institute of Science & Technology (UNIST) Ulsan, South Korea
 ------  
 
 Experience
 ======
-...
-dfs
+
+
 ------
 
 Teaching & Mentoring
 ======
-...
+
 ------
 
 Professional Services
 ======
-...
+
+
 ------
 
 Honors & Awards
 ======
-...
+
+
 ------
