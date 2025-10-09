@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Dongyun Han"
   pronouns         : # example: "she/her"  
-  bio              : "He is a postdoc fellow at Clemson University. He earned a Ph.D. degree in the Computer Science Department at Utah State University. His research interests lie in the design, develop ment, and evaluation of visualization and immersive environment systems to help humans communicate with data for sense-making and decision-making process."
+  bio              : "He is a postdoc fellow at Clemson University. He earned a Ph.D. degree in the Computer Science Department at Utah State University. His research interests lie in Data Visualization and VR/AR"
   location         : "Clemson, SC"
   employer         : "Clemson University"
   uri              : # URL
@@ -252,15 +252,15 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # # _teaching
-  # - scope:
-  #     path: ""
-  #     type: teaching
-  #   values:
-  #     layout: single
-  #     author_profile: true
-  #     share: true
-  #     comments: true
+  # _teaching
+  - scope:
+      path: ""
+      type: teaching
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comments: true
   # _publications
   - scope:
       path: ""
@@ -270,23 +270,23 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # # _portfolio
-  # - scope:
-  #     path: ""
-  #     type: portfolio
-  #   values:
-  #     layout: single
-  #     author_profile: true
-  #     share: true
-  #     comment: true
-  # # _talks
-  # - scope:
-  #     path: ""
-  #     type: talks
-  #   values:
-  #     layout: talk
-  #     author_profile: true
-  #     share: true
+  # _portfolio
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comment: true
+  # _talks
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
+      author_profile: true
+      share: true
 
 
 # Sass/SCSS
