@@ -42,6 +42,7 @@ Education
 ***2010.03~2018.03:***
 - Bachelor of Science in Computer Science and Engineering  
   Ulsan National Institute of Science & Technology (UNIST) Ulsan, South Korea
+
 ------  
 
 Experience
@@ -57,7 +58,7 @@ Experience
 
 ------
 
-Teaching & Mentoring
+<!-- Teaching & Mentoring
 ======
 - Utah State University
 
@@ -66,7 +67,7 @@ Teaching & Mentoring
 
     **Spring:** 
 
-    Graduate Teaching Assistant, CS4700: Programming Languages
+        Graduate Teaching Assistant, CS4700: Programming Languages
 
     **Fall 2024:**
 
@@ -111,7 +112,7 @@ Teaching & Mentoring
     **Spring 2019**
     Graduate Teaching Assistant, CSE610 Advanced Information Visualization 
 
-------
+------ -->
 
 Professional Services
 ======
@@ -119,7 +120,7 @@ Professional Services
 
 ------
 
-Honors & Awards
+<!-- Honors & Awards
 ======
 - 2025
     A finalist for the Doctoral Student Researcher of the Year Award at the 2025 Robins Awards, Utah State University
@@ -142,4 +143,4 @@ University
 
 - 2010 ~ 2018
     Recipient of National Scholarship for Undergraduate student from Korean Government, UNIST
-
+ -->
