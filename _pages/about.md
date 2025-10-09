@@ -63,36 +63,41 @@ Teaching & Mentoring
 **Summer 2025:**
 
 **Spring:** 
-Graduate Teaching Assistant, CS4700: Programming Languages
+    Graduate Teaching Assistant, CS4700: Programming Languages
 
 **Fall 2024:** 
-Graduate Teaching Assistant, CS5800: Introduction to Database Systems
-Graduate Teaching Assistant, CS5890: Intro to Interactive Virtual Reality
+    Graduate Teaching Assistant, CS5800: Introduction to Database Systems
+    
+    Graduate Teaching Assistant, CS5890: Intro to Interactive Virtual Reality
 
 **Summer**
-Special Talk ‘Exploring VR as an Alternative to the Real‑World ’ at Pusan National University
+    Special Talk ‘Exploring VR as an Alternative to the Real‑World ’ at Pusan National University
 
 **Spring**
-Guest Lecturer at CS5890 Intro To Introduction Virtual Reality
-Mentee: Chaehyun Lee, Hallym University (international visiting scholar)
-Mentee: Bada Lee, Hallym University (international visiting scholar)
+    Guest Lecturer at CS5890 Intro To Introduction Virtual Reality
+    
+    Mentee: Chaehyun Lee, Hallym University (international visiting scholar)
+
+    Mentee: Bada Lee, Hallym University (international visiting scholar)
 
 **Fall 2023**
-Mentee: Siyeon Bak, Hallym University (international visiting scholar)
-Mentee: Sohui Kim, Hallym University (international visiting scholar)
+    Mentee: Siyeon Bak, Hallym University (international visiting scholar)
+
+    Mentee: Sohui Kim, Hallym University (international visiting scholar)
 
 - North Carolina A&T State University
 **Spring 2021**
-Autodesk Student Project Moderator
-Graduate Teaching Assistant, COMP 322: Internet Systems
+    Autodesk Student Project Moderator
+    
+    Graduate Teaching Assistant, COMP 322: Internet Systems
 
 **Fall 2020**
-Graduate Teaching Assistant, COMP 322: Internet Systems
+    Graduate Teaching Assistant, COMP 322: Internet Systems
 Mentee: Katimu Lissa
 
 - Ulsan National Institute of Science & Technology (UNIST)
 **Spring 2019**
-Graduate Teaching Assistant, CSE610 Advanced Information Visualization 
+    Graduate Teaching Assistant, CSE610 Advanced Information Visualization 
 
 ------
 
@@ -104,6 +109,25 @@ Professional Services
 
 Honors & Awards
 ======
+- 2025
+    A finalist for the Doctoral Student Researcher of the Year Award at the 2025 Robins Awards, Utah State University
 
+    Recipient of the 2025 College of Science Doctoral Student Researcher of the Year Award, Utah State University
 
-------
+    Recipient of the 2025 Department of Computer Science Outstanding Graduate Student Award, Utah State
+University
+
+- 2023
+    Recipient of IEEE International Conference on Big Data (BigData) Student Rravel Award
+
+- 2018 ~ 2020
+    Recipient of National Scholarship for Graduate student from Korean Government, UNIST
+
+- 2018
+    Design work presentation at HCI KOREA ’18
+
+    Patent number 18‑83657, ‘A Tangible Device for Exploring Fine Dust of Cities Around the World’
+
+- 2010 ~ 2018
+    Recipient of National Scholarship for Undergraduate student from Korean Government, UNIST
+
