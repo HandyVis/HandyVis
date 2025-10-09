@@ -19,26 +19,27 @@ analytics systems to enhance human interaction with data, facilitating sense‑m
 Education
 ======
 ***2025.08~Present:*** 
-PostDoc Fellow in School of Computing
-Clemson University, Clemson, SC, USA
-Research Advisor: Dr. Federico Iuricich
+- PostDoc Fellow in School of Computing
+  Clemson University, Clemson, SC, USA
+  Research Advisor: Dr. Federico Iuricich
 
 ***2021.08~2025.08:***
-Doctor of Philosophy in Computer Science
-Utah State University, Logan, UT, USA
-Research Advisor: Dr. Isaac Cho
+- Doctor of Philosophy in Computer Science
+  Utah State University, Logan, UT, USA
+  Research Advisor: Dr. Isaac Cho
 
 ***2020.01~2021.05:***
-Doctor of Philosophy in Computer Science
-North Carolina A&T State University, Greensboto, NC, USA
-Research Advisor: Dr. Isaac Cho
+- Doctor of Philosophy in Computer Science
+  North Carolina A&T State University, Greensboto, NC, USA
+  Research Advisor: Dr. Isaac Cho
 
 ***2018.03~2020.03:***
-Master of Science in Computer Science and Engineering
-Ulsan National Institute of Science & Technology (UNIST), Ulsan, South Korea
+- Master of Science in Computer Science and Engineering
+  Ulsan National Institute of Science & Technology (UNIST), Ulsan, South Korea
+  
 ***2010.03~2018.03:***
-Bachelor of Science in Computer Science and Engineering
-Ulsan National Institute of Science & Technology (UNIST), Ulsan, South Korea
+- Bachelor of Science in Computer Science and Engineering
+  Ulsan National Institute of Science & Technology (UNIST), Ulsan, South Korea
 
 Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
 
