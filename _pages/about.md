@@ -25,7 +25,7 @@ Education
   Clemson University, Clemson, SC, USA  
   Research Advisor: Dr. Federico Iuricich</small>
 
-***2021.08~2025.08:</small>***
+***2021.08~2025.08:***
 - <small>Doctor of Philosophy in Computer Science  
   Utah State University, Logan, UT, USA  
   Research Advisor: Dr. Isaac Cho</small>
@@ -114,11 +114,11 @@ Experience
 
 ------ -->
 
-Professional Services
+<!-- Professional Services
 ======
 
 
-------
+------ -->
 
 <!-- Honors & Awards
 ======

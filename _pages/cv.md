@@ -1,7 +1,7 @@
 ---
 layout: archive
-title: "CV"
-permalink: /cv/
+title: "Etc"
+permalink: /etc/
 author_profile: true
 redirect_from:
   - /resume
@@ -9,56 +9,74 @@ redirect_from:
 
 {% include base_path %}
 
-Education
+Professional Services
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+***2025*** 
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+- **Student Volunteer Chair**, IEEE International Symposium on Mixed and Augmented Reality (ISMAR)
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- **Invited Reviewer,** IEEE Transactions on Visualization and Computer Graphics (TVCG)
 
-Publications
+- **Invited Reviewer,** IEEE Virtual Reality and 3D User Interfaces (VR)
+
+- **Program Committee**, The 4th International Workshop on eXtended Reality for Industrial and Occupational
+Support (XRIOS) at IEEE VR 2025
+
+
+***2024*** 
+
+- **Student Volunteer,** IEEE International Symposium on Mixed and Augmented Reality (ISMAR)
+
+- **Program Committee,** IEEE International Symposium on Mixed and Augmented Reality (ISMAR) Demo track
+
+- **Invited Reviewer,** IEEE Transactions on Visualization and Computer Graphics (TVCG)
+
+- **Invited Reviewer,** PRESENCE: Virtual and Augmented Reality
+
+- **Invited Reviewer,** IEEE International Symposium on Mixed and Augmented Reality (ISMAR)
+
+- **Co‑Organizer,** The 3rd International Workshop on eXtended Reality for Industrial and Occupational Support
+(XRIOS) at IEEE VR 2024
+
+- **Student Volunteer,** IEEE Virtual Reality and 3D User Interfaces (VR)
+
+
+***2023*** 
+
+- **Student Volunteer,** IEEE International Symposium on Mixed and Augmented Reality (ISMAR)
+
+- **Program Committee,** IEEE Virtual Reality and 3D User Interfaces (VR) Poster track
+
+- **Invited Reviewer,** IEEE International Symposium on Mixed and Augmented Reality (ISMAR)
+
+***2022*** 
+
+- **Invited Reviewer,** IEEE Virtual Reality and 3D User Interfaces (VR)
+
+------  
+
+Honors & Awards
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+
+***2025*** 
+- A finalist for the Doctoral Student Researcher of the Year Award at the 2025 Robins Awards, Utah State University
+
+- Recipient of the 2025 College of Science Doctoral Student Researcher of the Year Award, Utah State University
+
+- Recipient of the 2025 Department of Computer Science Outstanding Graduate Student Award, Utah State University
+
+***2023*** 
+- Recipient of IEEE International Conference on Big Data (BigData) Student Rravel Award
+
+***2018~2020*** 
+- Recipient of National Scholarship for Graduate student from Korean Government, UNIST
+
+***2018*** 
+- Design work presentation at HCI KOREA ’18
+
+- Patent number 18‑83657, ‘A Tangible Device for Exploring Fine Dust of Cities Around the World’
+
+
+***2017, 2015, 2010~2013,***
+- Recipient of National Scholarship for Undergraduate student from Korean Government, UNIST 
