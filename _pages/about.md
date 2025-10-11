@@ -7,12 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-Research Statement
-======
+<!-- Research Statement
+====== -->
 Research Interesting: 
 
 - Data Visual Analytics
-- Virtual Reality (VR), Augmented Reality(AR), and 
+- Virtual Reality (VR) and Augmented Reality(AR)
 - Immersive Analytics
 
 The growing amount of data offers valuable insights, both within specialized domains and in our everyday lives. Data
