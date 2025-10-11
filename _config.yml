@@ -26,8 +26,8 @@ author:
   avatar           : "profile.png"
   name             : "Dongyun Han"
   pronouns         : # example: "she/her"  
-  bio              : "He is a postdoc fellow at Clemson University. He earned a Ph.D. degree in the Computer Science Department at Utah State University. His research interests lie in Data Visualization and VR/AR"
-  location         : "Clemson, SC"
+  bio              : "He is a postdoc fellow at Clemson University. He earned a Ph.D. degree in the Computer Science Department at Utah State University. His research interests lie in Data Visualization and VR/AR."
+  location         : # "Clemson, SC"
   employer         : "Clemson University"
   uri              : # URL
   email            : "dongyuh@clemson.edu" 

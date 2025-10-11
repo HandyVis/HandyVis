@@ -19,9 +19,6 @@ main:
     
   # - title: "Portfolio"
   #   url: /portfolio/
-        
-  # - title: "Etc"
-  #   url: /year-archive/
     
   - title: "Services & Awards"
     url: /etc/
