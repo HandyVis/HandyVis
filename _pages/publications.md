@@ -11,7 +11,7 @@ redirect_from:
 
 You can also find my articles on [my Google Scholar profile](https://scholar.google.com/citations?user=9uUGn4wAAAAJ&hl=en&oi=ao)
 
-**Highlighted** names refer to myself, and **\*** indicates an equal contribution to the first author.
+<small>**Highlighted** names refer to myself, and **\*** indicates an equal contribution to the first author.</small>
 
 Refereed Journal Articles
 ======
