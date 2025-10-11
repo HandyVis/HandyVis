@@ -25,27 +25,22 @@ analytics systems to enhance human interaction with data, facilitating sense‑m
 Education
 ======
 ***2025.08~Present:*** 
-- PostDoc Fellow in School of Computing  
-  Clemson University, Clemson, SC, USA  
+- PostDoc Fellow in School of Computing at Clemson University, Clemson, SC, USA  
   Research Advisor: Dr. Federico Iuricich
 
 ***2021.08~2025.08:***
-- Doctor of Philosophy in Computer Science  
-  Utah State University, Logan, UT, USA  
+- Doctor of Philosophy in Computer Science at Utah State University, Logan, UT, USA  
   Research Advisor: Dr. Isaac Cho
 
 ***2020.01~2021.05:***
-- Doctor of Philosophy in Computer Science  
-  North Carolina A&T State University, Greensboto, NC, USA  
+- Doctor of Philosophy in Computer Science at North Carolina A&T State University, Greensboto, NC, USA  
   Research Advisor: Dr. Isaac Cho
 
 ***2018.03~2020.03:***
-- Master of Science in Computer Science and Engineering  
-  Ulsan National Institute of Science & Technology (UNIST), Ulsan,South Korea
+- Master of Science in Computer Science and Engineering at Ulsan National Institute of Science & Technology (UNIST), Ulsan,South Korea
 
 ***2010.03~2018.03:***
-- Bachelor of Science in Computer Science and Engineering  
-  Ulsan National Institute of Science & Technology (UNIST) Ulsan, South Korea
+- Bachelor of Science in Computer Science and Engineering at Ulsan National Institute of Science & Technology (UNIST) Ulsan, South Korea
 
 ------  
 
