@@ -10,56 +10,59 @@ redirect_from:
 {% include base_path %}
 
 
-Teaching & Mentoring
+Utah State University
 ======
-- Utah State University
 
-    **Summer 2025:**
-    ...
+**Summer 2025:**
+- Invited Talk ‘Immersive Analytics: Data Visualization and VR/AR’ at University of Utah
 
-    **Spring:** 
+- Invited Talk ‘Evaluating the Effects of 3D User Interactions on Human Cognition and Perception for Immersive
+Data Visual Analytics’ at UNIST
 
-        Graduate Teaching Assistant, CS4700: Programming Languages
+- Invited Talk at Daegu Gyeongbuk Institute of Science and Technology (DGIST)
 
-    **Fall 2024:**
+- Invited Talk at Sejong University
 
-    Graduate Teaching Assistant, CS5800: Introduction to Database Systems
-    
-    Graduate Teaching Assistant, CS5890: Intro to Interactive Virtual Reality
+**Spring:** 
+- Invited Talk ‘Evaluating the Effects of 3D User Interactions on Human Cognition and Perception for Immersive
+Data Visual Analytics’ at University of Colorado Denver
 
-    **Summer**
+- Graduate Teaching Assistant, CS4700: Programming Languages
 
-    Special Talk ‘Exploring VR as an Alternative to the Real‑World ’ at Pusan National University
+**Fall 2024:**
+- Graduate Teaching Assistant, CS5800: Introduction to Database Systems
 
-    **Spring**
+- Graduate Teaching Assistant, CS5890: Intro to Interactive Virtual Reality
 
-    Guest Lecturer at CS5890 Intro To Introduction Virtual Reality
-    
-    Mentee: Chaehyun Lee, Hallym University (international visiting scholar)
+**Summer**
+- Special Talk ‘Exploring VR as an Alternative to the Real‑World ’ at Pusan National University
 
-    Mentee: Bada Lee, Hallym University (international visiting scholar)
+**Spring**
+- Guest Lecturer at CS5890 Intro To Introduction Virtual Reality
 
-    **Fall 2023**
+- Mentee: Chaehyun Lee, Hallym University (international visiting scholar)
 
-    Mentee: Siyeon Bak, Hallym University (international visiting scholar)
+- Mentee: Bada Lee, Hallym University (international visiting scholar)
 
-    Mentee: Sohui Kim, Hallym University (international visiting scholar)
+**Fall 2023**
+- Mentee: Siyeon Bak, Hallym University (international visiting scholar)
 
-- North Carolina A&T State University
+- Mentee: Sohui Kim, Hallym University (international visiting scholar)
 
-    **Spring 2021**
+North Carolina A&T State University
+======
 
-    Autodesk Student Project Moderator
-    
-    Graduate Teaching Assistant, COMP 322: Internet Systems
+**Spring 2021**
+- Autodesk Student Project Moderator
 
-    **Fall 2020**
+- Graduate Teaching Assistant, COMP 322: Internet Systems
 
-    Graduate Teaching Assistant, COMP 322: Internet Systems
+**Fall 2020**
+- Graduate Teaching Assistant, COMP 322: Internet Systems
 
-    Mentee: Katimu Lissa
+- Mentee: Katimu Lissa
 
-- Ulsan National Institute of Science & Technology (UNIST)
-
-    **Spring 2019**
-    Graduate Teaching Assistant, CSE610 Advanced Information Visualization 
+Ulsan National Institute of Science & Technology (UNIST)
+======
+**Spring 2019**
+- Graduate Teaching Assistant, CSE610 Advanced Information Visualization 
