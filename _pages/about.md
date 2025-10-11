@@ -48,11 +48,11 @@ Experience
 ======
 
 ***2024.05~2024.08:***
-- Research Intern at NASA Jet Propulsion Laboratory (JPL)
+- Research Intern at NASA Jet Propulsion Laboratory (JPL)  
   Research Advisor: Dr. Kyo Lee
 
 ***2023.08~2024.05:***
-- Research Intern at NASA Jet Propulsion Laboratory (JPL)
+- Research Intern at NASA Jet Propulsion Laboratory (JPL)  
   Research Advisor: Dr.Jinbo Wang and Dr. Matthew Bonnema 
 
 ------
